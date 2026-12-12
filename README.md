@@ -21,10 +21,13 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 
 ## Contenidos y cuadernos por Unidad de Trabajo
 
-### UT1 — Fundamentos del Aprendizaje Automático y entorno de trabajo
+### UT1 — Entorno de trabajo y fundamentos de Python para datos
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
-| **S01** | Introducción a la IA, tipos de aprendizaje y flujo de un proyecto ML | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/TU_REPO/blob/main/UT1_introduccion/UT1_S01_fundamentos.ipynb) |
+| **UT1S01** | Toma de contacto con Google Colab y repaso práctico de sintaxis básica de Python  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S01.ipynb) |
+| **UT1S02** | Introducción a Pandas, carga de archivos, inspección y filtrado básico de datos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S02.ipynb) |
+| **UT1S03** | Visualización de datos. Creación de gráficos de barras y de dispersión con Matplotlib y Seaborn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S03.ipynb) |
+| **UT1S04_addenda** | Guía de elección de gráficos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S04_addenda.ipynb) |
 
 ### UT2 — Análisis Exploratorio de Datos (EDA) y Preprocesamiento
 | Sesión | Contenidos principales | Cuaderno |
