@@ -32,15 +32,15 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 ### UT2 — Introducción al *Machine Learning* y preparación de datos
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
-| **S05** | Ingeniería de características (preprocesamiento para IA) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT2/UT2S05.ipynb) |
-| **S06** | Fundamentos del Aprendizaje Automático, higiene avanzada del dato y particionado Train/Test con Scikit-Learn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT2/UT2S06.ipynb) |
+| **UT2S05** | Ingeniería de características (preprocesamiento para IA) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT2/UT2S05.ipynb) |
+| **UT2S06** | Fundamentos del Aprendizaje Automático, higiene avanzada del dato y particionado Train/Test con Scikit-Learn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT2/UT2S06.ipynb) |
 
 ### UT3 — Aprendizaje Supervisado I: Clasificación
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
-| **S01** | Árboles de Decisión (`DecisionTreeClassifier`), Gini, poda e importancia de variables | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/TU_REPO/blob/main/UT3_clasificacion/UT3_S01_arboles.ipynb) |
-| **S02** | K-Vecinos Más Cercanos (`KNeighborsClassifier`), distancias y escalado con `StandardScaler` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/TU_REPO/blob/main/UT3_clasificacion/UT3_S02_knn.ipynb) |
-| **S03** | Evaluación avanzada (Matriz de Confusión, *Precision*, *Recall*, *F1*), Validación Cruzada y proyecto integral de *Churn* | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/TU_REPO/blob/main/UT3_clasificacion/UT3_S03_evaluacion_churn.ipynb) |
+| **UT3S07** | Clasificación basada en reglas: Árboles de decisión (`DecisionTreeClassifier`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT3/UT3S07.ipynb) |
+| **UT3S08** | K-Vecinos Más Cercanos (`KNeighborsClassifier`), distancias y escalado con `StandardScaler` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT3/UT3S08.ipynb) |
+| **UT3S09** | Evaluación avanzada (Matriz de Confusión, *Precision*, *Recall*, *F1*), Validación Cruzada y proyecto integral de *Churn* | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT3/UT3S09.ipynb) |
 
 ### UT4 — Aprendizaje Supervisado II: Regresión
 *Próximamente: Regresión lineal, modelos basados en árboles para regresión y métricas numéricas (MAE, RMSE, $R^2$).*
