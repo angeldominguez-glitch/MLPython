@@ -27,7 +27,7 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 | **UT1S01** | Toma de contacto con Google Colab y repaso práctico de sintaxis básica de Python  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S01.ipynb) |
 | **UT1S02** | Introducción a Pandas, carga de archivos, inspección y filtrado básico de datos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S02.ipynb) |
 | **UT1S03** | Visualización de datos. Creación de gráficos de barras y de dispersión con Matplotlib y Seaborn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S03.ipynb) |
-| **UT1S04_addenda** | Guía de elección de gráficos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S04_addenda.ipynb) |
+| **UT1S04** | —Addenda— Guía de elección de gráficos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S04_addenda.ipynb) |
 
 ### UT2 — Introducción al *Machine Learning* y preparación de datos
 | Sesión | Contenidos principales | Cuaderno |
