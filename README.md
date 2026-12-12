@@ -29,12 +29,11 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 | **UT1S03** | Visualización de datos. Creación de gráficos de barras y de dispersión con Matplotlib y Seaborn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S03.ipynb) |
 | **UT1S04_addenda** | Guía de elección de gráficos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S04_addenda.ipynb) |
 
-### UT2 — Análisis Exploratorio de Datos (EDA) y Preprocesamiento
+### UT2 — Introducción al *Machine Learning* y preparación de datos
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
-| **S01** | Carga, inspección y manipulación de datos con `Pandas` y `NumPy` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/TU_REPO/blob/main/UT2_eda_preprocesamiento/UT2_S01_pandas_eda.ipynb) |
-| **S02** | Visualización exploratoria con `Matplotlib` y `Seaborn` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/TU_REPO/blob/main/UT2_eda_preprocesamiento/UT2_S02_visualizacion.ipynb) |
-| **S03** | Limpieza, imputación de nulos, codificación (*Encoding*) y escalado | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/TU_REPO/blob/main/UT2_eda_preprocesamiento/UT2_S03_preprocesamiento.ipynb) |
+| **S05** | Ingeniería de características (preprocesamiento para IA) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT2/UT2S05.ipynb) |
+| **S06** | Fundamentos del Aprendizaje Automático, higiene avanzada del dato y particionado Train/Test con Scikit-Learn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT2/UT2S06.ipynb) |
 
 ### UT3 — Aprendizaje Supervisado I: Clasificación
 | Sesión | Contenidos principales | Cuaderno |
