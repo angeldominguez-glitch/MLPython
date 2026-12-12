@@ -87,7 +87,7 @@ Todo el contenido de este repositorio (cuadernos interactivos, código y recurso
 
 Si reutilizas estos cuadernos o infografías en tus clases, apuntes o proyectos, utiliza la siguiente referencia:
 
-> **DOMÍNGUEZ PEQUEÑO, Ángel T.** (2026). *Aprendizaje Automático con Python — Materiales docentes de 2º DAM* [Repositorio de GitHub]. Disponible en: `[https://github.com/angeldominguez-glitch/MLPython](https://github.com/angeldominguez-glitch/MLPython)` (Licencia CC BY-NC 4.0).
+> **DOMÍNGUEZ PEQUEÑO, Ángel T.** (2026). *Aprendizaje Automático con Python — Materiales docentes de 2º DAM* [Repositorio de GitHub]. Disponible en: [https://github.com/angeldominguez-glitch/MLPython](https://github.com/angeldominguez-glitch/MLPython) (Licencia CC BY-NC 4.0).
 
 Si lo enlazas directamente desde otro cuaderno de Colab, web o repositorio en Markdown:
 
